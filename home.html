@@ -21,7 +21,7 @@
         <ul>
             <li><a href="home.html">Home</a></li>
             <li><a href="our-photos.html">Gallery</a></li>
-            <li><a href="reasons.html">Reasons</a></li>
+            <li><a href="reasons.html">old Reasons</a></li>
             <li><a href="message.html">Message</a></li>
         </ul>
     </nav>
@@ -33,13 +33,13 @@
 
     <!-- محتوى إضافي -->
     <div class="content">
-        <p>Enjoy Your Gift ❤️</p>
+        <p>Enjoy Your old Gift ❤️</p>
     </div>
 
     <!-- العداد مع الجمل -->
     <div class="timer-wrapper">
-        <h1 class="main-title">Time Since Our First Talk ❤️</h1>
-        <p class="sub-title">Since The Day you Became my Girlfriend</p>
+        <h1 class="main-title">Time our relationship lasted...</h1>
+        <p class="sub-title">Since The Day you were my Girlfriend</p>
 
         <div class="timer-container">
             <div class="time-box">
@@ -60,7 +60,7 @@
             </div>
         </div>
 
-        <p class="footer-text">Every second with you has been a blessing! ❤️</p>
+        <p class="footer-text">Every second with you was a blessing...</p>
     </div>
 </div>  <!-- نهاية timer-wrapper -->
 
@@ -71,26 +71,18 @@
     <div style="height: 200px;"></div>
 
     <!-- JavaScript العداد -->
-    <script>
-        function updateTimer() {
-            const startDate = new Date("2024-04-24T00:00:00");
-            const now = new Date();
-            const diff = now - startDate;
+   
+<script>
+    function updateTimer() {
+        document.getElementById("days").innerText = 930;
+        document.getElementById("hours").innerText = 0;
+        document.getElementById("minutes").innerText = 0;
+        document.getElementById("seconds").innerText = 0;
+    }
 
-            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-            const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
-            const minutes = Math.floor((diff / (1000 * 60)) % 60);
-            const seconds = Math.floor((diff / 1000) % 60);
+    updateTimer();
+</script>
 
-            document.getElementById("days").innerText = days;
-            document.getElementById("hours").innerText = hours;
-            document.getElementById("minutes").innerText = minutes;
-            document.getElementById("seconds").innerText = seconds;
-        }
-
-        setInterval(updateTimer, 1000);
-        updateTimer();
-    </script>
 </body>
 </html>
 
